@@ -8,9 +8,9 @@ import Svg, { Line, Circle, Polygon, Text as SvgText } from 'react-native-svg';
 import * as DocumentPicker from 'expo-document-picker';
 import * as Sharing from 'expo-sharing';
 
-const TASKS_KEY = '@zehori_tasks_v1';
-const CATS_KEY = '@zehori_cats_v1';
-const ONBOARDING_KEY = '@zehori_onboarded_v1';
+const TASKS_KEY = '@zadachnik_tasks_v1';
+const CATS_KEY = '@zadachnik_cats_v1';
+const ONBOARDING_KEY = '@zadachnik_onboarded_v1';
 
 const PRIORITIES = [
   { id: 'normal', label: 'Обычная', color: '#38BDF8', level: 1 },
@@ -832,7 +832,7 @@ export default function App() {
               {onboardingStep === 0 ? '🚀' : onboardingStep === 1 ? '🌌' : '🐱'}
             </Text>
             <Text style={[styles.modalTitle, { textAlign: 'center' }]}>
-              {onboardingStep === 0 && 'Добро пожаловать в ZEHORI!'}
+              {onboardingStep === 0 && 'Добро пожаловать в Zadachnik!'}
               {onboardingStep === 1 && 'Космический граф связей'}
               {onboardingStep === 2 && 'Умный котик-ассистент'}
             </Text>
@@ -859,7 +859,7 @@ export default function App() {
             <Text style={{ fontSize: 40, textAlign: 'center', marginBottom: 8 }}>☕️</Text>
             <Text style={[styles.modalTitle, { textAlign: 'center' }]}>Поддержать автора</Text>
             <Text style={{ color: '#D1D5DB', fontSize: 14, textAlign: 'center', lineHeight: 20, marginBottom: 14 }}>
-              Приложение Zehori создано независимым разработчиком. Если оно помогает тебе в учёбе и делах, ты можешь угостить автора кофе!
+              Приложение Zadachnik создано независимым разработчиком. Если оно помогает тебе в учёбе и делах, ты можешь угостить автора кофе!
               p.s: Связь со мной: @Immortalityzv, приложение еще в разработке!
             </Text>
             <View style={{ backgroundColor: '#1E1E22', padding: 12, borderRadius: 12, borderWidth: 1, borderColor: '#38BDF8', marginBottom: 16 }}>
@@ -896,7 +896,7 @@ export default function App() {
             source={require('./assets/logo.png')}
             style={{ width: 150, height: 150, borderRadius: 34, marginBottom: 16 }}
           />
-          <Text style={styles.splashTitle}>ZEHORI</Text>
+          <Text style={styles.splashTitle}>Zadachnik</Text>
           <Text style={styles.splashSub}>Твоя вселенная задач</Text>
         </Animated.View>
       )}

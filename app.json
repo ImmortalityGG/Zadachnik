@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "ZEHORI",
-    "slug": "Zehori",
+    "name": "Zadachnik",
+    "slug": "Zadachnik",
     "version": "1.0.0",
     "icon": "./assets/logo.png",
     "android": {
-      "package": "com.immortalitygg.zehori",
+      "package": "com.immortalitygg.zadachnik",
       "adaptiveIcon": {
         "foregroundImage": "./assets/logo.png",
         "backgroundColor": "#050811"
