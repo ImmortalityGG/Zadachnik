@@ -629,25 +629,37 @@ export default function App() {
               },
             ]}
           >
-            <Svg style={styles.infiniteSvg} pointerEvents="none">
-              {tasks.map((task) => {
-                if (!task.parentId) return null;
-                const parent = tasks.find((p) => p.id === task.parentId);
-                if (!parent) return null;
-                return (
+                        {tasks.map((task) => {
+              if (!task.parentId) return null;
+              const parent = tasks.find((p) => p.id === task.parentId);
+              if (!parent) return null;
+              const x1 = parent.x + 50;
+              const y1 = parent.y + 22;
+              const x2 = task.x + 50;
+              const y2 = task.y + 22;
+              const minX = Math.min(x1, x2) - 10;
+              const minY = Math.min(y1, y2) - 10;
+              const w = Math.abs(x2 - x1) + 20;
+              const h = Math.abs(y2 - y1) + 20;
+              return (
+                <Svg
+                  key={task.id}
+                  pointerEvents="none"
+                  style={{ position: 'absolute', left: minX, top: minY, width: w, height: h }}
+                >
                   <Line
-                    key={task.id}
-                    x1={parent.x + 5050}
-                    y1={parent.y + 5022}
-                    x2={task.x + 5050}
-                    y2={task.y + 5022}
+                    x1={x1 - minX}
+                    y1={y1 - minY}
+                    x2={x2 - minX}
+                    y2={y2 - minY}
                     stroke="#38BDF8"
-                    strokeOpacity="0.6"
-                    strokeWidth="2"
+                    strokeOpacity="0.85"
+                    strokeWidth="2.5"
                   />
-                );
-              })}
-            </Svg>
+                </Svg>
+              );
+            })}
+
             {tasks.map((task) => (
               <StarNode
                 key={task.id}
